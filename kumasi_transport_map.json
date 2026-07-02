@@ -1,0 +1,3244 @@
+{
+    "factory": {
+        "id": "factory",
+        "name": "Logs & Lumber Ltd",
+        "type": "factory",
+        "lat": 6.673222,
+        "lon": -1.608833,
+        "color": "red"
+    },
+    "nodes": [
+        {
+            "id": "Kodei",
+            "name": "Kodei",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kejetia",
+            "name": "Kejetia",
+            "lat": 6.6986467,
+            "lon": -1.6234607,
+            "color": "green",
+            "workers": 60,
+            "confidence": 0.85,
+            "place_type": "market"
+        },
+        {
+            "id": "Asokwa",
+            "name": "Asokwa",
+            "lat": 6.6727609,
+            "lon": -1.6057742,
+            "color": "blue",
+            "workers": 25,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sawua",
+            "name": "Sawua",
+            "lat": 6.6255526,
+            "lon": -1.5367907,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asawasi",
+            "name": "Asawase",
+            "lat": 6.710171,
+            "lon": -1.5391633,
+            "color": "blue",
+            "workers": 9,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dr.Mensah",
+            "name": "Dr Mensah",
+            "lat": 6.69986,
+            "lon": -1.6191897,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Jachie",
+            "name": "Jachie",
+            "lat": 6.7288278,
+            "lon": -1.4916657,
+            "color": "blue",
+            "workers": 7,
+            "confidence": 0.6,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Fumesua",
+            "name": "Fumesua",
+            "lat": 6.7107697,
+            "lon": -1.5214379,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.6,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Tech Junction",
+            "name": "Tech Junction",
+            "lat": 6.6867141,
+            "lon": -1.5734545,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "junction"
+        },
+        {
+            "id": "Atonsu",
+            "name": "Atonsu",
+            "lat": 6.6573652,
+            "lon": -1.5925817,
+            "color": "blue",
+            "workers": 45,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Pramso",
+            "name": "Pramso",
+            "lat": 6.5580096,
+            "lon": -1.5096159,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Feyiase",
+            "name": "Feyiase",
+            "lat": 6.6122959,
+            "lon": -1.5593664,
+            "color": "blue",
+            "workers": 9,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Anloga",
+            "name": "Anloga",
+            "lat": 6.6885593,
+            "lon": -1.5970898,
+            "color": "blue",
+            "workers": 20,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ahinsan",
+            "name": "Ahinsan",
+            "lat": 6.67678,
+            "lon": -1.5928821,
+            "color": "blue",
+            "workers": 37,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ahinsan Estate",
+            "name": "Ahinsan Estate",
+            "lat": 6.67678,
+            "lon": -1.5928821,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.7,
+            "place_type": "suburb"
+        },
+        {
+            "id": "Kotwi",
+            "name": "Kotwi",
+            "lat": 6.6033804,
+            "lon": -1.658721,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Santasi",
+            "name": "Santasi",
+            "lat": 6.6723232,
+            "lon": -1.6410716,
+            "color": "green",
+            "workers": 10,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aputuogya",
+            "name": "Aputuogya",
+            "lat": 6.6007864,
+            "lon": -1.5571102,
+            "color": "blue",
+            "workers": 15,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ampabame",
+            "name": "Ampabame",
+            "lat": 6.7158752,
+            "lon": -1.6455567,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ahodwo Roundabout",
+            "name": "Ahodwo Roundabout",
+            "lat": 6.6692874,
+            "lon": -1.6175645,
+            "color": "green",
+            "workers": 17,
+            "confidence": 0.9,
+            "place_type": "roundabout"
+        },
+        {
+            "id": "Hemang",
+            "name": "Hemang",
+            "lat": 6.6442589,
+            "lon": -1.6706085,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Gyinyase",
+            "name": "Gyinyase",
+            "lat": 6.6609258,
+            "lon": -1.5746176,
+            "color": "blue",
+            "workers": 8,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kuwait",
+            "name": "Kuwait",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 5,
+            "confidence": 0.0,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Bomso",
+            "name": "Bomso",
+            "lat": 6.6839413,
+            "lon": -1.5800394,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kuntanase",
+            "name": "Kuntanase",
+            "lat": 6.5408465,
+            "lon": -1.4768101,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kokoben",
+            "name": "Kokoben",
+            "lat": 6.6128305,
+            "lon": -1.7184066,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Moshie Zongo",
+            "name": "Moshie Zongo",
+            "lat": 6.7217315,
+            "lon": -1.602931,
+            "color": "blue",
+            "workers": 5,
+            "confidence": 0.9,
+            "place_type": "suburb"
+        },
+        {
+            "id": "Dompoase",
+            "name": "Dompoase",
+            "lat": 6.6331291,
+            "lon": -1.5935484,
+            "color": "blue",
+            "workers": 8,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asafo",
+            "name": "Asafo",
+            "lat": 6.689271,
+            "lon": -1.6095668,
+            "color": "blue",
+            "workers": 8,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu Bokro",
+            "name": "Atonsu Bokro",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 10,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kaase",
+            "name": "Kaase",
+            "lat": 6.6464328,
+            "lon": -1.6124073,
+            "color": "blue",
+            "workers": 5,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kwadaso Estate",
+            "name": "Kwadaso Estate",
+            "lat": 6.6938444,
+            "lon": -1.6520186,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.8,
+            "place_type": "suburb"
+        },
+        {
+            "id": "Santasi Roundabout",
+            "name": "Santasi Roundabout",
+            "lat": 6.6723232,
+            "lon": -1.6410716,
+            "color": "green",
+            "workers": 6,
+            "confidence": 0.9,
+            "place_type": "roundabout"
+        },
+        {
+            "id": "Tanoso",
+            "name": "Tanoso",
+            "lat": 6.6967673,
+            "lon": -1.665004,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Wood Village",
+            "name": "Wood Village",
+            "lat": 6.6208415,
+            "lon": -1.605079,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sewua",
+            "name": "Sewua",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 5,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atasomanso",
+            "name": "Atasemanso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dakwadwom",
+            "name": "Dakodwom",
+            "lat": 6.6698531,
+            "lon": -1.6292515,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asokore Mampong",
+            "name": "Asokore Mampong",
+            "lat": 6.7024414,
+            "lon": -1.5729493,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboabokese",
+            "name": "Aboabokese",
+            "lat": 6.5933115,
+            "lon": -1.624158,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atinga Junction",
+            "name": "Atinga Junction",
+            "lat": 6.6572347,
+            "lon": -1.6192523,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Abidjan Nkwanta",
+            "name": "Abidjan Nkwanta",
+            "lat": 6.5810828,
+            "lon": -1.5444146,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.65,
+            "place_type": "junction"
+        },
+        {
+            "id": "Amakom",
+            "name": "Amakom",
+            "lat": 6.6868574,
+            "lon": -1.6061443,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Fabi",
+            "name": "Fabi",
+            "lat": 6.7021819,
+            "lon": -1.7402501,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.8,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dakodwom",
+            "name": "Dakodwom",
+            "lat": 6.6698531,
+            "lon": -1.6292515,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Barekese",
+            "name": "Barekese",
+            "lat": 6.7949396,
+            "lon": -1.7113271,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.45,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Mfensi",
+            "name": "Mfensi",
+            "lat": 6.7668075,
+            "lon": -1.7804888,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Buoho",
+            "name": "Buoho",
+            "lat": 6.7966436,
+            "lon": -1.6465844,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Danyame",
+            "name": "Danyame",
+            "lat": 6.6828935,
+            "lon": -1.6333956,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Oforikrom",
+            "name": "Oforikrom",
+            "lat": 6.6880665,
+            "lon": -1.5942469,
+            "color": "blue",
+            "workers": 9,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adagya",
+            "name": "Adagya",
+            "lat": 6.616831,
+            "lon": -1.5824183,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboantem",
+            "name": "Aboantem",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Esereso",
+            "name": "Esereso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 9,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Fawoade",
+            "name": "Fawoade",
+            "lat": 6.7872286,
+            "lon": -1.5671966,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.6,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kwamo",
+            "name": "Kwamo",
+            "lat": 6.7144473,
+            "lon": -1.503254,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Anloga Junction",
+            "name": "Anloga Junction",
+            "lat": 6.6885593,
+            "lon": -1.5970898,
+            "color": "green",
+            "workers": 23,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Tafo",
+            "name": "Tafo",
+            "lat": 6.741892,
+            "lon": -1.610432,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sawaba",
+            "name": "Sawaba",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "High School Juction",
+            "name": "High School Junction",
+            "lat": 6.6903393,
+            "lon": -1.5480316,
+            "color": "blue",
+            "workers": 9,
+            "confidence": 0.8,
+            "place_type": "junction"
+        },
+        {
+            "id": "Aboabo",
+            "name": "Aboabo",
+            "lat": 6.6989717,
+            "lon": -1.5978764,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atwima Agogo",
+            "name": "Atwima Agogo",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ejisu",
+            "name": "Ejisu",
+            "lat": 6.7139918,
+            "lon": -1.4665782,
+            "color": "blue",
+            "workers": 8,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Labour",
+            "name": "Labour",
+            "lat": 6.6893211,
+            "lon": -1.6118642,
+            "color": "green",
+            "workers": 3,
+            "confidence": 0.75,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Ramseyer",
+            "name": "Ramseyer",
+            "lat": 6.6894269,
+            "lon": -1.6216166,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.8,
+            "place_type": "church"
+        },
+        {
+            "id": "Feyaise",
+            "name": "Feyiase",
+            "lat": 6.6122959,
+            "lon": -1.5593664,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sepe",
+            "name": "Sepe",
+            "lat": 6.721138,
+            "lon": -1.5961964,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.8,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Post Office",
+            "name": "Post Office",
+            "lat": 6.7225625,
+            "lon": -1.633547,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Abirem",
+            "name": "Abirem",
+            "lat": 6.7450111,
+            "lon": -1.5511494,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Agogo",
+            "name": "Agogo",
+            "lat": 6.6999719,
+            "lon": -1.7154177,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.8,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Donyina",
+            "name": "Donyina",
+            "lat": 6.6396629,
+            "lon": -1.4933933,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Tech",
+            "name": "Tech",
+            "lat": 6.6868858,
+            "lon": -1.5728956,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.75,
+            "place_type": "school"
+        },
+        {
+            "id": "Kaasi",
+            "name": "Kaase",
+            "lat": 6.6464328,
+            "lon": -1.6124073,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu S-line",
+            "name": "Atonsu S-Line",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "South",
+            "name": "South",
+            "lat": 6.6949332,
+            "lon": -1.6430414,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adridi",
+            "name": "Adridi",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Amokom",
+            "name": "Amakom",
+            "lat": 6.6868574,
+            "lon": -1.6061443,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kronum",
+            "name": "Kronom",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 4,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Afracho",
+            "name": "Afracho",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sokoban",
+            "name": "Sokoban",
+            "lat": 6.6279591,
+            "lon": -1.6185777,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Daban",
+            "name": "Daban",
+            "lat": 6.6399961,
+            "lon": -1.6217816,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu Agogo",
+            "name": "Atonsu Agogo",
+            "lat": 6.6546792,
+            "lon": -1.5908699,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.5,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Fabi Gas Station",
+            "name": "Fabi Gas Station",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "High School Junction",
+            "name": "High School Junction",
+            "lat": 6.6903393,
+            "lon": -1.5480316,
+            "color": "green",
+            "workers": 27,
+            "confidence": 0.8,
+            "place_type": "junction"
+        },
+        {
+            "id": "Atonsu S-Line",
+            "name": "Atonsu S-Line",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Bokro Last Stop",
+            "name": "Bokro Last Stop",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Daban New Site",
+            "name": "Daban New Site",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Stadium",
+            "name": "Stadium",
+            "lat": 6.68217,
+            "lon": -1.6050642,
+            "color": "blue",
+            "workers": 8,
+            "confidence": 0.85,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Adum",
+            "name": "Adum",
+            "lat": 6.6942926,
+            "lon": -1.6233319,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Lobito",
+            "name": "Lobito",
+            "lat": 6.683044,
+            "lon": -1.6030973,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asuofia Asamang",
+            "name": "Asuofia Asaaman",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu Aprabon",
+            "name": "Atonsu Aprabon",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "S-Line",
+            "name": "S-Line",
+            "lat": 6.6990956,
+            "lon": -1.6082203,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Jachie(Krofrom)",
+            "name": "Jachie(Krofrom)",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Roman Hill",
+            "name": "Roman Hill",
+            "lat": 6.6957138,
+            "lon": -1.6175759,
+            "color": "green",
+            "workers": 5,
+            "confidence": 0.9,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Anpayoo",
+            "name": "Anpayoo",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu Last Stop",
+            "name": "Atonsu Last Stop",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Asawase",
+            "name": "Asawase",
+            "lat": 6.710171,
+            "lon": -1.5391633,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Pankrono",
+            "name": "Pankrono",
+            "lat": 6.7503918,
+            "lon": -1.6085452,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Afful nkwanta",
+            "name": "Afful Nkwanta",
+            "lat": 6.6892817,
+            "lon": -1.6016382,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Oduom",
+            "name": "Oduom",
+            "lat": 6.6881975,
+            "lon": -1.5560997,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboabo Kese",
+            "name": "Aboabo Kese",
+            "lat": 6.5933115,
+            "lon": -1.624158,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu Monacco",
+            "name": "Atonsu Monacco",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ashanti New Town",
+            "name": "Ashanti New Town",
+            "lat": 6.7009522,
+            "lon": -1.6201994,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "suburb"
+        },
+        {
+            "id": "High School",
+            "name": "High School",
+            "lat": 6.7096645,
+            "lon": -1.6097202,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "school"
+        },
+        {
+            "id": "Kotei",
+            "name": "Kotei",
+            "lat": 6.6673196,
+            "lon": -1.5600854,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "school"
+        },
+        {
+            "id": "Ahomaso",
+            "name": "Ahomaso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Hinmang",
+            "name": "Hinmang",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kwahoma",
+            "name": "Kwahoma",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Airport Roundabout",
+            "name": "Airport Roundabout",
+            "lat": 6.7093617,
+            "lon": -1.5988636,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "roundabout"
+        },
+        {
+            "id": "Effigyasi",
+            "name": "Effigyasi",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Krofrom",
+            "name": "Krofrom",
+            "lat": 6.7135658,
+            "lon": -1.6155184,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboabo Sawaba",
+            "name": "Aboabo Sawaba",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Afful Nkwanta",
+            "name": "Afful Nkwanta",
+            "lat": 6.6892817,
+            "lon": -1.6016382,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Asuofia Asaaman",
+            "name": "Asuofia Asaaman",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sepe Buokrom",
+            "name": "Sepe Buokrom",
+            "lat": 6.721138,
+            "lon": -1.5961964,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.8,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adako Jachie",
+            "name": "Adako Jachie",
+            "lat": 6.7288278,
+            "lon": -1.4916657,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.6,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Abuakwa",
+            "name": "Abuakwa",
+            "lat": 6.6984509,
+            "lon": -1.7071563,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Esreso Adagya",
+            "name": "Esreso Adagya",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ejisu Onwe",
+            "name": "Ejisu Onwe",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Anloga junction",
+            "name": "Anloga Junction",
+            "lat": 6.6885593,
+            "lon": -1.5970898,
+            "color": "green",
+            "workers": 3,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Suame",
+            "name": "Suame",
+            "lat": 6.7163628,
+            "lon": -1.6369204,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Chwerepatre",
+            "name": "Chwerepatre",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboabo No. 2",
+            "name": "Aboabo No. 2",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Gyinyasi",
+            "name": "Gyinyase",
+            "lat": 6.6609258,
+            "lon": -1.5746176,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Monacco",
+            "name": "Monaco",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Tafo Krofrom",
+            "name": "Tafo Krofrom",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kwadaso",
+            "name": "Kwadaso",
+            "lat": 6.681672,
+            "lon": -1.657028,
+            "color": "blue",
+            "workers": 6,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atonsu New Site",
+            "name": "Atonsu New Site",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Abountem",
+            "name": "Abountem",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Mampong",
+            "name": "Mampong",
+            "lat": 6.7024414,
+            "lon": -1.5729493,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Esreso",
+            "name": "Esereso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Bantama",
+            "name": "Bantama",
+            "lat": 6.7051319,
+            "lon": -1.63486,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "JCM",
+            "name": "JCM",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "school"
+        },
+        {
+            "id": "Offinso",
+            "name": "Offinso",
+            "lat": 6.7518113,
+            "lon": -1.6428448,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kona",
+            "name": "Kona",
+            "lat": 6.8744489,
+            "lon": -1.5073393,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Anloga Juntion",
+            "name": "Anloga Junction",
+            "lat": 6.6885593,
+            "lon": -1.5970898,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Tafo Krom",
+            "name": "Tafo Krom",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aputuogya Zongo",
+            "name": "Aputuogya Zongo",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "suburb"
+        },
+        {
+            "id": "Parkoso",
+            "name": "Parkoso",
+            "lat": 6.721344,
+            "lon": -1.5424204,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "South Junction",
+            "name": "South Junction",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "junction"
+        },
+        {
+            "id": "Apinkra",
+            "name": "Apinkra",
+            "lat": 6.5383474,
+            "lon": -1.5432803,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Pankrono Estate",
+            "name": "Pankrono Estate",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "suburb"
+        },
+        {
+            "id": "Aboabo Station",
+            "name": "Aboabo Station",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Aboabo No. 1",
+            "name": "Aboabo No. 1",
+            "lat": 6.6989717,
+            "lon": -1.5978764,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.4,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "High Tension",
+            "name": "High Tension",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "landmark"
+        },
+        {
+            "id": "Maakro",
+            "name": "Maakro",
+            "lat": 6.7308322,
+            "lon": -1.6343397,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kenyasi",
+            "name": "Kenyasi",
+            "lat": 6.7417667,
+            "lon": -1.5609987,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Aboabo Kwanwoma",
+            "name": "Aboabo Kwanwoma",
+            "lat": 6.5933115,
+            "lon": -1.624158,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ahodwo",
+            "name": "Ahodwo",
+            "lat": 6.656522,
+            "lon": -1.6196492,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "DECEASED",
+            "name": "DECEASED",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adiebeba",
+            "name": "Adiebeba",
+            "lat": 6.6640774,
+            "lon": -1.6156527,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ashtown",
+            "name": "Ashtown",
+            "lat": 6.7053776,
+            "lon": -1.6203458,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Boukrom",
+            "name": "Buokrom",
+            "lat": 6.7275244,
+            "lon": -1.5943295,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kronom",
+            "name": "Kronom",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Buokrom",
+            "name": "Buokrom",
+            "lat": 6.7275244,
+            "lon": -1.5943295,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Mayaanka",
+            "name": "Mayaanka",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Fayiase",
+            "name": "Fayiase",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Labour Asafo",
+            "name": "Asafo Labour",
+            "lat": 6.6893211,
+            "lon": -1.6118642,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.8,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Santasi Apri",
+            "name": "Santasi Apire",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adumasa",
+            "name": "Adumasa",
+            "lat": 6.6168156,
+            "lon": -1.6719376,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ohwim Amanfrom",
+            "name": "Ohwim Amanfrom",
+            "lat": 6.7486149,
+            "lon": -1.6750718,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kumasi",
+            "name": "Kumasi",
+            "lat": 6.6985605,
+            "lon": -1.6233086,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kontanase",
+            "name": "Kontanase",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sokoban Krofrom",
+            "name": "Sokoban Krofrom",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sokoban New Site",
+            "name": "Sokoban New Site",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Village",
+            "name": "Village",
+            "lat": 6.7018465,
+            "lon": -1.6289039,
+            "color": "green",
+            "workers": 2,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ayigya",
+            "name": "Ayigya",
+            "lat": 6.6889685,
+            "lon": -1.5709186,
+            "color": "blue",
+            "workers": 3,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asafo Labour",
+            "name": "Asafo Labour",
+            "lat": 6.6893211,
+            "lon": -1.6118642,
+            "color": "green",
+            "workers": 9,
+            "confidence": 0.8,
+            "place_type": "tro_tro_stop"
+        },
+        {
+            "id": "Atasemanso",
+            "name": "Atasemanso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Boadi",
+            "name": "Boadi",
+            "lat": 6.6923665,
+            "lon": -1.5467897,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dompoase Aprabo",
+            "name": "Dompoase Aprabon",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Behenase",
+            "name": "Behenase",
+            "lat": 6.6606554,
+            "lon": -1.6954243,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Breman - Abusuakurowaa",
+            "name": "Breman - Abusuakurowaa",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Kentinkrono",
+            "name": "Kentinkrono",
+            "lat": 6.6881975,
+            "lon": -1.5560997,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ampabame No. 1",
+            "name": "Ampabame No. 1",
+            "lat": 6.7158752,
+            "lon": -1.6455567,
+            "color": "blue",
+            "workers": 2,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atwima Kokoben",
+            "name": "Atwima Kokoben",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ophilia",
+            "name": "Ophilia",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asanko",
+            "name": "Asanko",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dichemso",
+            "name": "Dichemso",
+            "lat": 6.7117489,
+            "lon": -1.6031134,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Dompoase Aprabon",
+            "name": "Dompoase Aprabon",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atwima Akyeasi",
+            "name": "Atwima Akyeasi",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Atwima Koforidua",
+            "name": "Atwima Koforidua",
+            "lat": 6.7272868,
+            "lon": -1.7285201,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Yenyawoso",
+            "name": "Yenyawoso",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Patasi",
+            "name": "Patasi",
+            "lat": 6.6801443,
+            "lon": -1.6433144,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sokoban Ampayo",
+            "name": "Sokoban Ampayo",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sewua Prabon",
+            "name": "Sewua Prabon",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Adadientem",
+            "name": "Adadientem",
+            "lat": 6.7146045,
+            "lon": -1.4283299,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.65,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sofoline",
+            "name": "Sofoline",
+            "lat": 6.6986446,
+            "lon": -1.6449435,
+            "color": "green",
+            "workers": 1,
+            "confidence": 0.55,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Abrepo Junction",
+            "name": "Abrepo Junction",
+            "lat": 6.7084167,
+            "lon": -1.6371876,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.9,
+            "place_type": "junction"
+        },
+        {
+            "id": "Tafo Atimatim",
+            "name": "Tafo Atimatim",
+            "lat": 6.741892,
+            "lon": -1.610432,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Apramang",
+            "name": "Apramang",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Ahenema Kokoben",
+            "name": "Ahenema Kokoben",
+            "lat": 6.6285026,
+            "lon": -1.6514844,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Tafo 3 Miles",
+            "name": "Tafo 3 Miles",
+            "lat": 6.7156328,
+            "lon": -1.6130429,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.7,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Sewua Tetrefu",
+            "name": "Sewua Tetrefu",
+            "lat": NaN,
+            "lon": NaN,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.0,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Twedie",
+            "name": "Twedie",
+            "lat": 6.6596976,
+            "lon": -1.7235285,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        },
+        {
+            "id": "Asuofia",
+            "name": "Asuofia",
+            "lat": 6.7689172,
+            "lon": -1.6840122,
+            "color": "blue",
+            "workers": 1,
+            "confidence": 0.75,
+            "place_type": "neighborhood"
+        }
+    ],
+    "flows": [
+        {
+            "from": "Kodei",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Kejetia",
+            "to": "factory",
+            "workers": 60
+        },
+        {
+            "from": "Asokwa",
+            "to": "factory",
+            "workers": 25
+        },
+        {
+            "from": "Sawua",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Asawasi",
+            "to": "Dr.Mensah",
+            "workers": 1
+        },
+        {
+            "from": "Dr.Mensah",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Jachie",
+            "to": "factory",
+            "workers": 6
+        },
+        {
+            "from": "Fumesua",
+            "to": "Tech Junction",
+            "workers": 1
+        },
+        {
+            "from": "Tech Junction",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu",
+            "to": "factory",
+            "workers": 45
+        },
+        {
+            "from": "Pramso",
+            "to": "factory",
+            "workers": 5
+        },
+        {
+            "from": "Feyiase",
+            "to": "factory",
+            "workers": 9
+        },
+        {
+            "from": "Anloga",
+            "to": "factory",
+            "workers": 19
+        },
+        {
+            "from": "Ahinsan",
+            "to": "factory",
+            "workers": 37
+        },
+        {
+            "from": "Ahinsan Estate",
+            "to": "Atonsu",
+            "workers": 1
+        },
+        {
+            "from": "Kotwi",
+            "to": "Santasi",
+            "workers": 1
+        },
+        {
+            "from": "Santasi",
+            "to": "factory",
+            "workers": 8
+        },
+        {
+            "from": "Aputuogya",
+            "to": "factory",
+            "workers": 11
+        },
+        {
+            "from": "Ampabame",
+            "to": "Ahodwo Roundabout",
+            "workers": 4
+        },
+        {
+            "from": "Ahodwo Roundabout",
+            "to": "factory",
+            "workers": 17
+        },
+        {
+            "from": "Hemang",
+            "to": "Santasi",
+            "workers": 1
+        },
+        {
+            "from": "Gyinyase",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Kuwait",
+            "to": "factory",
+            "workers": 5
+        },
+        {
+            "from": "Bomso",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Kuntanase",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Kokoben",
+            "to": "Santasi",
+            "workers": 1
+        },
+        {
+            "from": "Moshie Zongo",
+            "to": "Dr.Mensah",
+            "workers": 1
+        },
+        {
+            "from": "Dompoase",
+            "to": "factory",
+            "workers": 7
+        },
+        {
+            "from": "Asafo",
+            "to": "factory",
+            "workers": 8
+        },
+        {
+            "from": "Atonsu Bokro",
+            "to": "factory",
+            "workers": 9
+        },
+        {
+            "from": "Kaase",
+            "to": "factory",
+            "workers": 5
+        },
+        {
+            "from": "Kwadaso Estate",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Santasi Roundabout",
+            "to": "factory",
+            "workers": 6
+        },
+        {
+            "from": "Tanoso",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Wood Village",
+            "to": "factory",
+            "workers": 6
+        },
+        {
+            "from": "Sewua",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Atasomanso",
+            "to": "Dakwadwom",
+            "workers": 1
+        },
+        {
+            "from": "Dakwadwom",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "VACATED",
+            "to": "factory",
+            "workers": 6
+        },
+        {
+            "from": "Asokore Mampong",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Aboabokese",
+            "to": "Atinga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Atinga Junction",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Abidjan Nkwanta",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Amakom",
+            "to": "factory",
+            "workers": 4
+        },
+        {
+            "from": "Fabi",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Atasomanso",
+            "to": "Dakodwom",
+            "workers": 1
+        },
+        {
+            "from": "Dakodwom",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Barekese",
+            "to": "Kejetia",
+            "workers": 3
+        },
+        {
+            "from": "Mfensi",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Buoho",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Danyame",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Oforikrom",
+            "to": "factory",
+            "workers": 9
+        },
+        {
+            "from": "Asawasi",
+            "to": "factory",
+            "workers": 5
+        },
+        {
+            "from": "Adagya",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Aboantem",
+            "to": "Aputuogya",
+            "workers": 2
+        },
+        {
+            "from": "Esereso",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Fawoade",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kwamo",
+            "to": "Anloga Junction",
+            "workers": 3
+        },
+        {
+            "from": "Anloga Junction",
+            "to": "factory",
+            "workers": 23
+        },
+        {
+            "from": "Tafo",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Santasi",
+            "to": "Ahodwo Roundabout",
+            "workers": 2
+        },
+        {
+            "from": "Sawaba",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "High School Juction",
+            "to": "factory",
+            "workers": 9
+        },
+        {
+            "from": "Aboabo",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Atwima Agogo",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu",
+            "to": "Labour",
+            "workers": 1
+        },
+        {
+            "from": "Labour",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Ramseyer",
+            "to": "High School Juction",
+            "workers": 1
+        },
+        {
+            "from": "Esereso",
+            "to": "High School Juction",
+            "workers": 3
+        },
+        {
+            "from": "Feyaise",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Pramso",
+            "to": "High School Juction",
+            "workers": 1
+        },
+        {
+            "from": "Sepe",
+            "to": "Post Office",
+            "workers": 2
+        },
+        {
+            "from": "Post Office",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Abirem",
+            "to": "Agogo",
+            "workers": 1
+        },
+        {
+            "from": "Agogo",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Donyina",
+            "to": "Labour",
+            "workers": 1
+        },
+        {
+            "from": "Sepe",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Sawaba",
+            "to": "Labour",
+            "workers": 1
+        },
+        {
+            "from": "Aputuogya",
+            "to": "High School Juction",
+            "workers": 1
+        },
+        {
+            "from": "Tech",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Kaasi",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Atonsu S-line",
+            "to": "High School Juction",
+            "workers": 1
+        },
+        {
+            "from": "South",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Adridi",
+            "to": "Amokom",
+            "workers": 1
+        },
+        {
+            "from": "Amokom",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Kronum",
+            "to": "Kejetia",
+            "workers": 3
+        },
+        {
+            "from": "Hemang",
+            "to": "Afracho",
+            "workers": 1
+        },
+        {
+            "from": "Afracho",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Sokoban",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Daban",
+            "to": "Ahodwo Roundabout",
+            "workers": 2
+        },
+        {
+            "from": "Atonsu Agogo",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Fabi Gas Station",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Esereso",
+            "to": "High School Junction",
+            "workers": 3
+        },
+        {
+            "from": "High School Junction",
+            "to": "factory",
+            "workers": 27
+        },
+        {
+            "from": "Sewua",
+            "to": "High School Junction",
+            "workers": 2
+        },
+        {
+            "from": "Atonsu S-Line",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Bokro Last Stop",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Daban New Site",
+            "to": "Ahodwo Roundabout",
+            "workers": 2
+        },
+        {
+            "from": "Adagya",
+            "to": "High School Junction",
+            "workers": 2
+        },
+        {
+            "from": "Stadium",
+            "to": "factory",
+            "workers": 8
+        },
+        {
+            "from": "Barekese",
+            "to": "Adum",
+            "workers": 1
+        },
+        {
+            "from": "Adum",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Lobito",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Asuofia Asamang",
+            "to": "Adum",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu Aprabon",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "S-Line",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu Bokro",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Jachie(Krofrom)",
+            "to": "Jachie",
+            "workers": 1
+        },
+        {
+            "from": "Gyinyase",
+            "to": "High School Junction",
+            "workers": 6
+        },
+        {
+            "from": "Asawasi",
+            "to": "Roman Hill",
+            "workers": 1
+        },
+        {
+            "from": "Roman Hill",
+            "to": "factory",
+            "workers": 5
+        },
+        {
+            "from": "Anpayoo",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu Last Stop",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Kokoben",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Asawase",
+            "to": "Roman Hill",
+            "workers": 1
+        },
+        {
+            "from": "Pankrono",
+            "to": "Roman Hill",
+            "workers": 1
+        },
+        {
+            "from": "Afful nkwanta",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Oduom",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo Kese",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu Monacco",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Ashanti New Town",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Sawaba",
+            "to": "Anloga Junction",
+            "workers": 3
+        },
+        {
+            "from": "Adagya",
+            "to": "High School",
+            "workers": 1
+        },
+        {
+            "from": "High School",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Aputuogya",
+            "to": "High School Junction",
+            "workers": 3
+        },
+        {
+            "from": "Kotei",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Asokore Mampong",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Ahomaso",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Hinmang",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kwahoma",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Airport Roundabout",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Effigyasi",
+            "to": "Ejisu",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Ramseyer",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu",
+            "to": "Tech",
+            "workers": 1
+        },
+        {
+            "from": "Krofrom",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Jachie",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo Sawaba",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Anloga",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Aboabokese",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu S-line",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Afful Nkwanta",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Asuofia Asaaman",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Sepe Buokrom",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Adako Jachie",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Tech",
+            "to": "Anloga Junction",
+            "workers": 2
+        },
+        {
+            "from": "Abuakwa",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Esreso Adagya",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Asawasi",
+            "to": "Stadium",
+            "workers": 1
+        },
+        {
+            "from": "Adagya",
+            "to": "Atonsu",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu Onwe",
+            "to": "Anloga junction",
+            "workers": 1
+        },
+        {
+            "from": "Anloga junction",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Suame",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Chwerepatre",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo No. 2",
+            "to": "Anloga junction",
+            "workers": 1
+        },
+        {
+            "from": "Gyinyasi",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Monacco",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Tafo Krofrom",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kwadaso",
+            "to": "Kejetia",
+            "workers": 5
+        },
+        {
+            "from": "Sawaba",
+            "to": "Roman Hill",
+            "workers": 1
+        },
+        {
+            "from": "Atonsu New Site",
+            "to": "High School Junction",
+            "workers": 2
+        },
+        {
+            "from": "Abountem",
+            "to": "Aputuogya",
+            "workers": 1
+        },
+        {
+            "from": "Tech",
+            "to": "Anloga junction",
+            "workers": 1
+        },
+        {
+            "from": "Mampong",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Aboabokese",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Ahinsan Estate",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Esreso",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Bantama",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "JCM",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Offinso",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kona",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Moshie Zongo",
+            "to": "Anloga Juntion",
+            "workers": 1
+        },
+        {
+            "from": "Anloga Juntion",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Tafo Krom",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Aputuogya Zongo",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Parkoso",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "South Junction",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Apinkra",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Pankrono Estate",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Asawasi",
+            "to": "Aboabo Station",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo Station",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo No. 1",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "High Tension",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Maakro",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kenyasi",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Aboabo Kwanwoma",
+            "to": "Ahodwo",
+            "workers": 1
+        },
+        {
+            "from": "Ahodwo",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Moshie Zongo",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "DECEASED",
+            "to": "factory",
+            "workers": 3
+        },
+        {
+            "from": "Adiebeba",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Ashtown",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Boukrom",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Dompoase",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Kronom",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Buokrom",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ahodwo",
+            "to": "Mayaanka",
+            "workers": 1
+        },
+        {
+            "from": "Mayaanka",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Fayiase",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Ejisu",
+            "to": "Labour Asafo",
+            "workers": 2
+        },
+        {
+            "from": "Labour Asafo",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Kronum",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Santasi Apri",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Adumasa",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ohwim Amanfrom",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kumasi",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Kontanase",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Sokoban Krofrom",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Sokoban New Site",
+            "to": "Village",
+            "workers": 1
+        },
+        {
+            "from": "Village",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Daban",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ayigya",
+            "to": "Asafo Labour",
+            "workers": 3
+        },
+        {
+            "from": "Asafo Labour",
+            "to": "factory",
+            "workers": 9
+        },
+        {
+            "from": "Atasemanso",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Boadi",
+            "to": "Asafo Labour",
+            "workers": 1
+        },
+        {
+            "from": "Abidjan Nkwanta",
+            "to": "High School Junction",
+            "workers": 2
+        },
+        {
+            "from": "Kwamo",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Dompoase Aprabo",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Behenase",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Breman - Abusuakurowaa",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Kentinkrono",
+            "to": "Asafo Labour",
+            "workers": 1
+        },
+        {
+            "from": "Pankrono",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ampabame No. 1",
+            "to": "factory",
+            "workers": 2
+        },
+        {
+            "from": "Atwima Kokoben",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Adagya",
+            "to": "Ophilia",
+            "workers": 1
+        },
+        {
+            "from": "Ophilia",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Ejisu",
+            "to": "Asafo Labour",
+            "workers": 2
+        },
+        {
+            "from": "Moshie Zongo",
+            "to": "Kejetia",
+            "workers": 2
+        },
+        {
+            "from": "Krofrom",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Asanko",
+            "to": "Village",
+            "workers": 1
+        },
+        {
+            "from": "Dichemso",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Dompoase Aprabon",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Kotwi",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Atwima Akyeasi",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Atwima Koforidua",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Yenyawoso",
+            "to": "Anloga Junction",
+            "workers": 1
+        },
+        {
+            "from": "Patasi",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Sokoban Ampayo",
+            "to": "Ahodwo Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Sewua Prabon",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Adadientem",
+            "to": "Asafo Labour",
+            "workers": 1
+        },
+        {
+            "from": "Kwadaso",
+            "to": "Sofoline",
+            "workers": 1
+        },
+        {
+            "from": "Sofoline",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Abrepo Junction",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Tafo Atimatim",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Bomso",
+            "to": "Asafo Labour",
+            "workers": 1
+        },
+        {
+            "from": "Apramang",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Ahenema Kokoben",
+            "to": "Santasi Roundabout",
+            "workers": 1
+        },
+        {
+            "from": "Tafo 3 Miles",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Sewua Tetrefu",
+            "to": "High School Junction",
+            "workers": 1
+        },
+        {
+            "from": "Atasomanso",
+            "to": "factory",
+            "workers": 1
+        },
+        {
+            "from": "Twedie",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Asuofia",
+            "to": "Kejetia",
+            "workers": 1
+        },
+        {
+            "from": "Ashtown",
+            "to": "Kejetia",
+            "workers": 1
+        }
+    ]
+}
